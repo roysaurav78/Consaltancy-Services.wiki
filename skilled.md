@@ -1,0 +1,1 @@
+![skill set](https://github.com/roysaurav78/Consaltancy-Services/blob/master/5.PNG)
